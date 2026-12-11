@@ -1,0 +1,12 @@
+{"event": "memory_restored", "pid": 50, "source": "/mnt/agent-state/snapshots/memory.json", "timestamp": "2026-11-05T19:32:54.861098+00:00"}
+{"event": "startup", "pid": 50, "runtime_user": "nonroot", "timestamp": "2026-11-05T19:32:55.191261+00:00", "version": "1.0.0"}
+{"attempts": ["cloud"], "event": "route_completed", "final": "cloud", "latency_seconds": 1.75, "model": "private/nvidia/nemotron-3.5-super-120b-a12b", "pid": 50, "reason": "reasoning_or_long_context", "selected": "cloud", "timestamp": "2026-11-05T19:36:08.602474+00:00"}
+{"event": "memory_restored", "pid": 208, "source": "/var/lib/cardinal/memory.json", "timestamp": "2026-11-05T19:36:25.724129+00:00"}
+{"attempts": ["cloud"], "event": "route_completed", "final": "cloud", "latency_seconds": 1.09, "model": "private/nvidia/nemotron-3.5-super-120b-a12b", "pid": 50, "reason": "reasoning_or_long_context", "selected": "cloud", "timestamp": "2026-11-05T19:36:29.206868+00:00"}
+{"attempts": ["cloud"], "event": "route_completed", "final": "cloud", "latency_seconds": 0.293, "model": "private/nvidia/nemotron-3.5-super-120b-a12b", "pid": 50, "reason": "default_quality_route", "selected": "cloud", "timestamp": "2026-11-05T19:36:29.533783+00:00"}
+{"attempts": ["local"], "error": "ProxyError", "event": "route_failed", "pid": 50, "reason": "privacy_sensitive", "timestamp": "2026-11-05T19:37:15.055586+00:00"}
+{"event": "heartbeat", "pid": 50, "status": "ok", "timestamp": "2026-11-05T19:37:55.201494+00:00"}
+{"attempts": ["local"], "event": "route_completed", "final": "local", "latency_seconds": 55.412, "model": "gemma4:e2b-it-qat", "pid": 50, "reason": "privacy_sensitive", "selected": "local", "timestamp": "2026-11-05T19:38:13.488638+00:00"}
+{"attempts": ["local"], "event": "route_completed", "final": "local", "latency_seconds": 3.078, "model": "gemma4:e2b-it-qat", "pid": 50, "reason": "privacy_sensitive", "selected": "local", "timestamp": "2026-11-05T19:38:16.580683+00:00"}
+{"attempts": ["cloud"], "event": "route_completed", "final": "cloud", "latency_seconds": 0.934, "model": "private/nvidia/nemotron-3.5-super-120b-a12b", "pid": 50, "reason": "reasoning_or_long_context", "selected": "cloud", "timestamp": "2026-11-05T19:38:27.077296+00:00"}
+{"event": "memory_restored", "pid": 262, "source": "/var/lib/cardinal/memory.json", "timestamp": "2026-11-05T19:38:28.419970+00:00"}

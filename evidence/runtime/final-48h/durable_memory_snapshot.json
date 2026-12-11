@@ -1,0 +1,2507 @@
+{
+  "activity": [
+    {
+      "detail": "cloud model handled reasoning_heavy request 008cd64b780946ce",
+      "kind": "routing",
+      "timestamp": "2026-11-12T04:13:42.643678+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 0dcdbe4087244b5d",
+      "kind": "routing",
+      "timestamp": "2026-11-12T04:13:47.545635+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 31883c0ae8764f99",
+      "kind": "routing",
+      "timestamp": "2026-11-12T04:24:42.873743+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 3c79b5edfb9c46b9",
+      "kind": "routing",
+      "timestamp": "2026-11-12T04:24:47.382473+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request c46d22d3b7584483",
+      "kind": "routing",
+      "timestamp": "2026-11-12T04:35:58.712813+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 3f886e39a04a4ea2",
+      "kind": "routing",
+      "timestamp": "2026-11-12T04:36:04.305746+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 8f4f474485b54efd",
+      "kind": "routing",
+      "timestamp": "2026-11-12T04:46:42.697566+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 2be429fdc4144f81",
+      "kind": "routing",
+      "timestamp": "2026-11-12T04:46:46.318236+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request bdf9395e9e3048e0",
+      "kind": "routing",
+      "timestamp": "2026-11-12T04:57:42.388663+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 5e7640d1212f4748",
+      "kind": "routing",
+      "timestamp": "2026-11-12T04:57:47.158539+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request f292dfe773554da1",
+      "kind": "routing",
+      "timestamp": "2026-11-12T05:08:43.614145+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 47763cad96d646a5",
+      "kind": "routing",
+      "timestamp": "2026-11-12T05:08:48.479946+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request bcdf234619fb4682",
+      "kind": "routing",
+      "timestamp": "2026-11-12T05:19:42.908615+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 91324877863940fd",
+      "kind": "routing",
+      "timestamp": "2026-11-12T05:19:47.037801+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 1615a9182dac48d2",
+      "kind": "routing",
+      "timestamp": "2026-11-12T05:30:42.025382+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 0d9a80a8741a4b3b",
+      "kind": "routing",
+      "timestamp": "2026-11-12T05:30:51.442896+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 398e442a82444387",
+      "kind": "routing",
+      "timestamp": "2026-11-12T05:41:42.166994+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request a9814a128a414de5",
+      "kind": "routing",
+      "timestamp": "2026-11-12T05:41:45.251667+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request e5ae399a637b4eb0",
+      "kind": "routing",
+      "timestamp": "2026-11-12T05:53:17.576915+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 088f739f2ecd41b4",
+      "kind": "routing",
+      "timestamp": "2026-11-12T05:53:21.901433+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 335a3d94524f4f53",
+      "kind": "routing",
+      "timestamp": "2026-11-12T06:03:42.061675+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 24223ae2310c4c92",
+      "kind": "routing",
+      "timestamp": "2026-11-12T06:03:46.052213+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request a2ee0b0ef32c4319",
+      "kind": "routing",
+      "timestamp": "2026-11-12T06:14:43.158795+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 8fd36edc1abf4c67",
+      "kind": "routing",
+      "timestamp": "2026-11-12T06:14:47.198651+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 35428449d5324e29",
+      "kind": "routing",
+      "timestamp": "2026-11-12T06:25:45.681262+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 3490da72f82b4cbd",
+      "kind": "routing",
+      "timestamp": "2026-11-12T06:25:54.703645+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 0870c4aa1b6c4d63",
+      "kind": "routing",
+      "timestamp": "2026-11-12T06:36:42.466500+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 50faba8dd3584699",
+      "kind": "routing",
+      "timestamp": "2026-11-12T06:36:46.145214+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 2fe1aa7e42654838",
+      "kind": "routing",
+      "timestamp": "2026-11-12T06:47:42.127238+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 3f74ea686fde4ab2",
+      "kind": "routing",
+      "timestamp": "2026-11-12T06:47:47.107195+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request af9e65e3d42e4937",
+      "kind": "routing",
+      "timestamp": "2026-11-12T06:58:43.525465+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 3f0d13ff454e4e73",
+      "kind": "routing",
+      "timestamp": "2026-11-12T06:58:48.365456+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request bdf0e223c8a7408a",
+      "kind": "routing",
+      "timestamp": "2026-11-12T07:09:43.729357+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 9c94c042dc82410e",
+      "kind": "routing",
+      "timestamp": "2026-11-12T07:09:47.175822+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 332ff42e29d94927",
+      "kind": "routing",
+      "timestamp": "2026-11-12T07:20:43.107327+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 1e1da55690084c5f",
+      "kind": "routing",
+      "timestamp": "2026-11-12T07:20:47.300186+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 0634d379ada04935",
+      "kind": "routing",
+      "timestamp": "2026-11-12T07:31:42.607893+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 6807d87dd8234ae7",
+      "kind": "routing",
+      "timestamp": "2026-11-12T07:31:45.949261+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 5964ab8a7fcf4c54",
+      "kind": "routing",
+      "timestamp": "2026-11-12T07:42:50.845599+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request a607d578a2ab4b95",
+      "kind": "routing",
+      "timestamp": "2026-11-12T07:42:54.323480+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 8f9022a4a6104526",
+      "kind": "routing",
+      "timestamp": "2026-11-12T07:53:42.487014+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 13b446e8c3f245cc",
+      "kind": "routing",
+      "timestamp": "2026-11-12T07:53:46.314355+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 2af02f3be12b4690",
+      "kind": "routing",
+      "timestamp": "2026-11-12T08:04:42.939364+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request a34a42233b9e4913",
+      "kind": "routing",
+      "timestamp": "2026-11-12T08:04:46.536923+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request bce4711197a7449f",
+      "kind": "routing",
+      "timestamp": "2026-11-12T08:15:44.790065+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 5d08dfefecc54102",
+      "kind": "routing",
+      "timestamp": "2026-11-12T08:15:48.130773+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request d2f33fd1ee9744cc",
+      "kind": "routing",
+      "timestamp": "2026-11-12T08:26:51.788637+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 10ff84c28f194fd1",
+      "kind": "routing",
+      "timestamp": "2026-11-12T08:26:58.051951+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request fe3e3b4c9488401b",
+      "kind": "routing",
+      "timestamp": "2026-11-12T08:37:42.798928+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 68ba0d6802164c13",
+      "kind": "routing",
+      "timestamp": "2026-11-12T08:37:46.605920+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request d74df54203fa44cd",
+      "kind": "routing",
+      "timestamp": "2026-11-12T08:48:42.534659+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 4b87b23e0cea4d87",
+      "kind": "routing",
+      "timestamp": "2026-11-12T08:48:46.708311+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request f0c9a77b48d149a2",
+      "kind": "routing",
+      "timestamp": "2026-11-12T08:59:42.634312+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 1db3aa908a6a41cd",
+      "kind": "routing",
+      "timestamp": "2026-11-12T08:59:45.907873+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 0e94eb656fcb410b",
+      "kind": "routing",
+      "timestamp": "2026-11-12T09:10:42.858398+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 4a5db2de26364eb8",
+      "kind": "routing",
+      "timestamp": "2026-11-12T09:10:46.393857+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 4e3f7d159240498a",
+      "kind": "routing",
+      "timestamp": "2026-11-12T09:21:42.317389+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 91973a1814e84b22",
+      "kind": "routing",
+      "timestamp": "2026-11-12T09:21:45.900540+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request cb40b1e8d6184b95",
+      "kind": "routing",
+      "timestamp": "2026-11-12T09:32:42.365311+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request eaa37bb03cb84821",
+      "kind": "routing",
+      "timestamp": "2026-11-12T09:32:52.009849+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request e49fd25a12684b9d",
+      "kind": "routing",
+      "timestamp": "2026-11-12T09:45:16.082797+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request d4ac466436fa4559",
+      "kind": "routing",
+      "timestamp": "2026-11-12T09:45:21.440620+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 51fa1f7082ab469b",
+      "kind": "routing",
+      "timestamp": "2026-11-12T09:56:04.869916+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request c1523b847f8c48a5",
+      "kind": "routing",
+      "timestamp": "2026-11-12T09:56:09.314299+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 3cc9dcf79df5426f",
+      "kind": "routing",
+      "timestamp": "2026-11-12T10:06:43.333965+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 20b9e510cc2344e3",
+      "kind": "routing",
+      "timestamp": "2026-11-12T10:06:46.781966+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 989ddf9dd95946db",
+      "kind": "routing",
+      "timestamp": "2026-11-12T10:17:42.483977+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 7108d00a622448a6",
+      "kind": "routing",
+      "timestamp": "2026-11-12T10:17:45.767321+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 902927c3ff8042f9",
+      "kind": "routing",
+      "timestamp": "2026-11-12T10:28:44.095038+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 237282b7bac64897",
+      "kind": "routing",
+      "timestamp": "2026-11-12T10:28:48.274667+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 16ee450521d24ecc",
+      "kind": "routing",
+      "timestamp": "2026-11-12T10:39:42.116685+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 88e00371f1d84dd0",
+      "kind": "routing",
+      "timestamp": "2026-11-12T10:39:45.635554+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request ee153f998f9a4e3b",
+      "kind": "routing",
+      "timestamp": "2026-11-12T10:50:42.392014+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request a873966b7b8a43da",
+      "kind": "routing",
+      "timestamp": "2026-11-12T10:50:47.305079+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request f7bfdb01b6a443ca",
+      "kind": "routing",
+      "timestamp": "2026-11-12T11:01:42.525100+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request a128938a8344417b",
+      "kind": "routing",
+      "timestamp": "2026-11-12T11:01:47.132540+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request e6701801f77446b5",
+      "kind": "routing",
+      "timestamp": "2026-11-12T11:13:00.522805+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request fede4c3c9bd74130",
+      "kind": "routing",
+      "timestamp": "2026-11-12T11:13:09.352754+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request db6ae70c1c364e2d",
+      "kind": "routing",
+      "timestamp": "2026-11-12T11:23:42.265545+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 760c81d5af28404c",
+      "kind": "routing",
+      "timestamp": "2026-11-12T11:23:45.530103+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request c1c1eba418aa4e14",
+      "kind": "routing",
+      "timestamp": "2026-11-12T11:34:43.222106+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request abcdee04fba340b0",
+      "kind": "routing",
+      "timestamp": "2026-11-12T11:34:47.615073+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request ebb32157dca44a03",
+      "kind": "routing",
+      "timestamp": "2026-11-12T11:45:42.709237+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request fcc21dbb2eb34ad5",
+      "kind": "routing",
+      "timestamp": "2026-11-12T11:45:47.152375+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request c9cd43ff39c14533",
+      "kind": "routing",
+      "timestamp": "2026-11-12T11:56:42.423103+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request ad5f5ec6291544db",
+      "kind": "routing",
+      "timestamp": "2026-11-12T11:56:45.465267+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request d1d4692b83db408e",
+      "kind": "routing",
+      "timestamp": "2026-11-12T12:07:45.430278+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 7f275c665fc8449e",
+      "kind": "routing",
+      "timestamp": "2026-11-12T12:07:49.918759+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 6cf82f7995814c40",
+      "kind": "routing",
+      "timestamp": "2026-11-12T12:18:42.433563+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request ef3630dfd4674bd9",
+      "kind": "routing",
+      "timestamp": "2026-11-12T12:18:45.379759+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 0599a21e188e4ce7",
+      "kind": "routing",
+      "timestamp": "2026-11-12T12:29:43.890771+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 5c3fc9ace67b441f",
+      "kind": "routing",
+      "timestamp": "2026-11-12T12:29:52.457546+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 8fe633eefc724ac0",
+      "kind": "routing",
+      "timestamp": "2026-11-12T12:40:42.212136+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 81721ae7e15e48ca",
+      "kind": "routing",
+      "timestamp": "2026-11-12T12:40:45.783074+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 5859ac8a07b648e7",
+      "kind": "routing",
+      "timestamp": "2026-11-12T12:51:44.336852+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 298b73b0c4c34f53",
+      "kind": "routing",
+      "timestamp": "2026-11-12T12:51:52.413019+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 9f268ab3dd83469d",
+      "kind": "routing",
+      "timestamp": "2026-11-12T13:02:42.467630+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 2f3440f5c1254058",
+      "kind": "routing",
+      "timestamp": "2026-11-12T13:02:47.775592+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 7a519f7fcd554392",
+      "kind": "routing",
+      "timestamp": "2026-11-12T13:13:42.752740+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request c6e01c7d81324df3",
+      "kind": "routing",
+      "timestamp": "2026-11-12T13:13:46.089972+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 78b2bb00f1644870",
+      "kind": "routing",
+      "timestamp": "2026-11-12T13:24:55.597576+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 2ebf873808144ef9",
+      "kind": "routing",
+      "timestamp": "2026-11-12T13:24:59.000230+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 5bcfd627b01a4055",
+      "kind": "routing",
+      "timestamp": "2026-11-12T13:35:45.397355+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request ba1b8c9c1a3f4a31",
+      "kind": "routing",
+      "timestamp": "2026-11-12T13:35:51.048987+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 14b01bedf6114d1b",
+      "kind": "routing",
+      "timestamp": "2026-11-12T13:46:46.350598+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 826a934a55b546c1",
+      "kind": "routing",
+      "timestamp": "2026-11-12T13:46:50.023256+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request c403f22b5cba461c",
+      "kind": "routing",
+      "timestamp": "2026-11-12T13:57:43.742126+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 7799f505cd774c25",
+      "kind": "routing",
+      "timestamp": "2026-11-12T13:57:53.537061+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 896a12e56b3e41af",
+      "kind": "routing",
+      "timestamp": "2026-11-12T14:08:47.395416+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request a050f034cf6445ef",
+      "kind": "routing",
+      "timestamp": "2026-11-12T14:08:50.550594+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 8c033b537dc644e5",
+      "kind": "routing",
+      "timestamp": "2026-11-12T14:19:42.681865+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 77d87e0532db4e42",
+      "kind": "routing",
+      "timestamp": "2026-11-12T14:19:45.721751+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request a32d4307b99b4267",
+      "kind": "routing",
+      "timestamp": "2026-11-12T14:30:42.823482+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 53ee9f75c3884a3c",
+      "kind": "routing",
+      "timestamp": "2026-11-12T14:30:46.324831+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 573a9555c22343bc",
+      "kind": "routing",
+      "timestamp": "2026-11-12T14:41:42.586799+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 2b41a6b743554880",
+      "kind": "routing",
+      "timestamp": "2026-11-12T14:41:48.487315+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 59c3873adffd4f49",
+      "kind": "routing",
+      "timestamp": "2026-11-12T14:52:42.697530+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 6fe92a8ec6954194",
+      "kind": "routing",
+      "timestamp": "2026-11-12T14:52:46.353831+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 96183ea927b34d66",
+      "kind": "routing",
+      "timestamp": "2026-11-12T15:03:42.922877+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 208292d4b1de4436",
+      "kind": "routing",
+      "timestamp": "2026-11-12T15:03:45.754943+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request c58598a9139d4c5b",
+      "kind": "routing",
+      "timestamp": "2026-11-12T15:14:42.833109+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 3ab06e24f8924fd0",
+      "kind": "routing",
+      "timestamp": "2026-11-12T15:14:49.027779+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request ed545f58d0034b74",
+      "kind": "routing",
+      "timestamp": "2026-11-12T15:26:12.330830+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 77809bfd860644a8",
+      "kind": "routing",
+      "timestamp": "2026-11-12T15:26:44.269665+00:00"
+    },
+    {
+      "detail": "delivered",
+      "kind": "morning_briefing",
+      "timestamp": "2026-11-12T15:30:00.948479+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 2abbe0097b754fb7",
+      "kind": "routing",
+      "timestamp": "2026-11-12T15:31:06.379415+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 446a6937aa6448db",
+      "kind": "routing",
+      "timestamp": "2026-11-12T15:31:51.862823+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request caa29a5da4c945c0",
+      "kind": "routing",
+      "timestamp": "2026-11-12T15:38:13.289917+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request f3022fc0ee7d45b4",
+      "kind": "routing",
+      "timestamp": "2026-11-12T15:38:41.202538+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 9ee51e11609b4468",
+      "kind": "routing",
+      "timestamp": "2026-11-12T15:49:43.508990+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 99643a5b3f42436e",
+      "kind": "routing",
+      "timestamp": "2026-11-12T15:49:47.840756+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request df0d33afc3cb4911",
+      "kind": "routing",
+      "timestamp": "2026-11-12T16:00:46.775005+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 1c28985039924422",
+      "kind": "routing",
+      "timestamp": "2026-11-12T16:00:51.632179+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request f61f9a3ea5834d27",
+      "kind": "routing",
+      "timestamp": "2026-11-12T16:11:42.526194+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request fee0860fbb824f74",
+      "kind": "routing",
+      "timestamp": "2026-11-12T16:11:47.954469+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 08dfa05c899d400d",
+      "kind": "routing",
+      "timestamp": "2026-11-12T16:22:45.302489+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 5785cb3f323f44a7",
+      "kind": "routing",
+      "timestamp": "2026-11-12T16:22:48.775298+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 19407f3ab7634111",
+      "kind": "routing",
+      "timestamp": "2026-11-12T16:33:42.903599+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 5f0e5975ee51409d",
+      "kind": "routing",
+      "timestamp": "2026-11-12T16:33:46.392511+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request d4d648348eaf4892",
+      "kind": "routing",
+      "timestamp": "2026-11-12T16:44:56.686833+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 8f862e56d6224670",
+      "kind": "routing",
+      "timestamp": "2026-11-12T16:45:00.344486+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request cde7a77adaaa4c34",
+      "kind": "routing",
+      "timestamp": "2026-11-12T16:55:42.916717+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request d41ee1d6e6064967",
+      "kind": "routing",
+      "timestamp": "2026-11-12T16:55:46.974038+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request de7882e1ae894388",
+      "kind": "routing",
+      "timestamp": "2026-11-12T17:06:42.817232+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 0516457f727342ae",
+      "kind": "routing",
+      "timestamp": "2026-11-12T17:06:46.092821+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request ae3608e6a6d54bd1",
+      "kind": "routing",
+      "timestamp": "2026-11-12T17:17:53.297438+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 38d031bc1bb248f2",
+      "kind": "routing",
+      "timestamp": "2026-11-12T17:17:57.839266+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 1e90b4bf990e4d59",
+      "kind": "routing",
+      "timestamp": "2026-11-12T17:28:49.045923+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 93479ce519c64ecc",
+      "kind": "routing",
+      "timestamp": "2026-11-12T17:28:58.178045+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request d4e9241107514cc6",
+      "kind": "routing",
+      "timestamp": "2026-11-12T17:39:58.449297+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request dffe2503845a4316",
+      "kind": "routing",
+      "timestamp": "2026-11-12T17:40:18.468581+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request d70048ab8cb14e06",
+      "kind": "routing",
+      "timestamp": "2026-11-12T17:50:42.919105+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 089d15f92d15466c",
+      "kind": "routing",
+      "timestamp": "2026-11-12T17:50:46.061201+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request e0891f3587ff40c5",
+      "kind": "routing",
+      "timestamp": "2026-11-12T18:01:42.517210+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request a59c6bbbbfde4576",
+      "kind": "routing",
+      "timestamp": "2026-11-12T18:01:46.643002+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 93175b4ea908410e",
+      "kind": "routing",
+      "timestamp": "2026-11-12T18:12:42.398311+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 50eb8a663198444b",
+      "kind": "routing",
+      "timestamp": "2026-11-12T18:12:45.680074+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 181bea876bd04220",
+      "kind": "routing",
+      "timestamp": "2026-11-12T18:23:42.920340+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 0ad77c2109394685",
+      "kind": "routing",
+      "timestamp": "2026-11-12T18:23:47.959698+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 3bc433cf3bb0402b",
+      "kind": "routing",
+      "timestamp": "2026-11-12T18:34:42.152340+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 705598f874cd4524",
+      "kind": "routing",
+      "timestamp": "2026-11-12T18:34:46.565443+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 36225b0a4e7e49c6",
+      "kind": "routing",
+      "timestamp": "2026-11-12T18:45:42.276734+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 89c85ae539c344a1",
+      "kind": "routing",
+      "timestamp": "2026-11-12T18:45:45.455528+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 9f6d22cc197f46d0",
+      "kind": "routing",
+      "timestamp": "2026-11-12T18:56:52.496294+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 5a1b0e642a24405b",
+      "kind": "routing",
+      "timestamp": "2026-11-12T18:57:10.651709+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 68ef0ca7af87463c",
+      "kind": "routing",
+      "timestamp": "2026-11-12T19:07:52.729767+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 47af77ccd2794b53",
+      "kind": "routing",
+      "timestamp": "2026-11-12T19:08:04.561823+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 6f1f96e6b5104032",
+      "kind": "routing",
+      "timestamp": "2026-11-12T19:18:42.143074+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request d5dc74814cca4a16",
+      "kind": "routing",
+      "timestamp": "2026-11-12T19:18:47.391571+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 6e2c151d5e094ace",
+      "kind": "routing",
+      "timestamp": "2026-11-12T19:30:22.639530+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request e992a9d9896242fd",
+      "kind": "routing",
+      "timestamp": "2026-11-12T19:30:26.352957+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request d7fe9ac91e254006",
+      "kind": "routing",
+      "timestamp": "2026-11-12T19:40:43.564416+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request da62dbf44cbf4746",
+      "kind": "routing",
+      "timestamp": "2026-11-12T19:40:46.410209+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 69e2341357dd405d",
+      "kind": "routing",
+      "timestamp": "2026-11-12T19:51:43.834199+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request e255597cb2cd4fe8",
+      "kind": "routing",
+      "timestamp": "2026-11-12T19:51:49.867746+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 3d93b76f5b594b74",
+      "kind": "routing",
+      "timestamp": "2026-11-12T20:02:46.797959+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 81035a2a54d445ca",
+      "kind": "routing",
+      "timestamp": "2026-11-12T20:02:58.080287+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request d09edd3333c94784",
+      "kind": "routing",
+      "timestamp": "2026-11-12T20:13:42.956569+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 3b9f5d8d49964c17",
+      "kind": "routing",
+      "timestamp": "2026-11-12T20:13:46.528460+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 90fec8ed0f0049aa",
+      "kind": "routing",
+      "timestamp": "2026-11-12T20:24:42.455238+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request ee8d4688033e4b67",
+      "kind": "routing",
+      "timestamp": "2026-11-12T20:24:46.182656+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 6ebe82420ff242e5",
+      "kind": "routing",
+      "timestamp": "2026-11-12T20:35:42.546383+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request b4d257a78b1e4231",
+      "kind": "routing",
+      "timestamp": "2026-11-12T20:35:46.185901+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request ac564d650d7442fb",
+      "kind": "routing",
+      "timestamp": "2026-11-12T20:46:46.278828+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request a39a26a2331742a3",
+      "kind": "routing",
+      "timestamp": "2026-11-12T20:46:49.654269+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 6a5797b918144c5e",
+      "kind": "routing",
+      "timestamp": "2026-11-12T20:57:42.763133+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request cdec32314ae94528",
+      "kind": "routing",
+      "timestamp": "2026-11-12T20:57:47.862041+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 7254d394054f45b8",
+      "kind": "routing",
+      "timestamp": "2026-11-12T21:08:48.234839+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request f5fed9b735194c09",
+      "kind": "routing",
+      "timestamp": "2026-11-12T21:08:58.468207+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request cf40e01f03bc42ef",
+      "kind": "routing",
+      "timestamp": "2026-11-12T21:19:42.414453+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 46bc3d030eb34fa8",
+      "kind": "routing",
+      "timestamp": "2026-11-12T21:19:45.770574+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 815c803a794a45ba",
+      "kind": "routing",
+      "timestamp": "2026-11-12T21:30:42.609145+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 95eaae7d3fe943de",
+      "kind": "routing",
+      "timestamp": "2026-11-12T21:30:46.673179+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request df3932ea2b06440e",
+      "kind": "routing",
+      "timestamp": "2026-11-12T21:41:42.659406+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 3ba67b73a2bc483e",
+      "kind": "routing",
+      "timestamp": "2026-11-12T21:41:46.290690+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request fb65cb0a670049ec",
+      "kind": "routing",
+      "timestamp": "2026-11-12T21:52:42.134673+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request ec1e322b9b9e46f9",
+      "kind": "routing",
+      "timestamp": "2026-11-12T21:52:45.412606+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request e9e7280016ad412b",
+      "kind": "routing",
+      "timestamp": "2026-11-12T22:03:42.218571+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request a9e2d7e760954756",
+      "kind": "routing",
+      "timestamp": "2026-11-12T22:03:46.396990+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 6153a87b44404874",
+      "kind": "routing",
+      "timestamp": "2026-11-12T22:14:42.357524+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 4e9853d253334db5",
+      "kind": "routing",
+      "timestamp": "2026-11-12T22:14:45.412690+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 2def978d775d4ea3",
+      "kind": "routing",
+      "timestamp": "2026-11-12T22:25:43.714491+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request eeef421b1b194f7d",
+      "kind": "routing",
+      "timestamp": "2026-11-12T22:25:46.936930+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 96b12fdce894487a",
+      "kind": "routing",
+      "timestamp": "2026-11-12T22:36:42.444087+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 7dced358409449e3",
+      "kind": "routing",
+      "timestamp": "2026-11-12T22:36:45.749822+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request fd7de62c41814f48",
+      "kind": "routing",
+      "timestamp": "2026-11-12T22:47:42.578547+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 1800d3ee580543ad",
+      "kind": "routing",
+      "timestamp": "2026-11-12T22:47:45.685364+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request de1e1b7820f84e68",
+      "kind": "routing",
+      "timestamp": "2026-11-12T22:59:24.860137+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request b7161d1e1ea74bcb",
+      "kind": "routing",
+      "timestamp": "2026-11-12T22:59:29.745601+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request f1674957f6c54b94",
+      "kind": "routing",
+      "timestamp": "2026-11-12T23:09:43.547134+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request e213176721ee4236",
+      "kind": "routing",
+      "timestamp": "2026-11-12T23:09:46.739244+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request b1d5bf21f67d4a04",
+      "kind": "routing",
+      "timestamp": "2026-11-12T23:21:10.888751+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request c15fb05874ff40a2",
+      "kind": "routing",
+      "timestamp": "2026-11-12T23:21:16.358781+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request d2ccf9637d294a42",
+      "kind": "routing",
+      "timestamp": "2026-11-12T23:31:42.723154+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request f9c489391be44742",
+      "kind": "routing",
+      "timestamp": "2026-11-12T23:31:46.369871+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 5f2f7c0caa784df0",
+      "kind": "routing",
+      "timestamp": "2026-11-12T23:42:42.353692+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request f3a30c7c3b9d4ffd",
+      "kind": "routing",
+      "timestamp": "2026-11-12T23:42:45.349424+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 80f18bd2c98a4ad2",
+      "kind": "routing",
+      "timestamp": "2026-11-12T23:53:42.420161+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request e5b6d2cbf9c94573",
+      "kind": "routing",
+      "timestamp": "2026-11-12T23:53:45.720127+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 2fa6b5f825144bb6",
+      "kind": "routing",
+      "timestamp": "2026-11-13T00:04:42.859559+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 343b0ac03a504b98",
+      "kind": "routing",
+      "timestamp": "2026-11-13T00:04:46.626564+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 898bb7bfcb64484b",
+      "kind": "routing",
+      "timestamp": "2026-11-13T00:15:50.258303+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request d1cd7572f3b840d0",
+      "kind": "routing",
+      "timestamp": "2026-11-13T00:15:54.083006+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request f7a26a9ae4fb485d",
+      "kind": "routing",
+      "timestamp": "2026-11-13T00:26:42.214372+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request b4d0ef14c42c4084",
+      "kind": "routing",
+      "timestamp": "2026-11-13T00:26:45.970721+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 1bea71d60f86480f",
+      "kind": "routing",
+      "timestamp": "2026-11-13T00:37:42.305271+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request efbd598bb28c490b",
+      "kind": "routing",
+      "timestamp": "2026-11-13T00:37:45.284449+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request f6efe6d172f74dc8",
+      "kind": "routing",
+      "timestamp": "2026-11-13T00:48:42.333576+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 8c9e497a8715410f",
+      "kind": "routing",
+      "timestamp": "2026-11-13T00:48:45.969303+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 8de52dfc87334a0b",
+      "kind": "routing",
+      "timestamp": "2026-11-13T00:59:42.035430+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 990ac00fbf1a4e3c",
+      "kind": "routing",
+      "timestamp": "2026-11-13T00:59:45.610518+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request a03783a48b1e4bf4",
+      "kind": "routing",
+      "timestamp": "2026-11-13T01:10:42.337340+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 9559f72ab28f4f98",
+      "kind": "routing",
+      "timestamp": "2026-11-13T01:10:45.376236+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request ac7cf6748f914578",
+      "kind": "routing",
+      "timestamp": "2026-11-13T01:21:43.338834+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request fc16bead4b644c88",
+      "kind": "routing",
+      "timestamp": "2026-11-13T01:21:47.185404+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 253669484bea49c7",
+      "kind": "routing",
+      "timestamp": "2026-11-13T01:32:42.812473+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 96f3719de3644449",
+      "kind": "routing",
+      "timestamp": "2026-11-13T01:32:46.453830+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 56cbaee23bcd4cc7",
+      "kind": "routing",
+      "timestamp": "2026-11-13T01:43:43.079798+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request e88a425dbe5b4c9c",
+      "kind": "routing",
+      "timestamp": "2026-11-13T01:43:47.983191+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request ad49743414044d48",
+      "kind": "routing",
+      "timestamp": "2026-11-13T01:54:45.830810+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 7d5f8ca4414c42f2",
+      "kind": "routing",
+      "timestamp": "2026-11-13T01:54:51.390076+00:00"
+    },
+    {
+      "detail": "recap delivered",
+      "kind": "end_of_day",
+      "timestamp": "2026-11-13T02:00:00.203970+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 834427746e7b4e33",
+      "kind": "routing",
+      "timestamp": "2026-11-13T02:00:42.681199+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request df2c2b9edb6740aa",
+      "kind": "routing",
+      "timestamp": "2026-11-13T02:00:49.415464+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request a5d173f7f0834acc",
+      "kind": "routing",
+      "timestamp": "2026-11-13T02:05:42.251277+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 9488563571b4498b",
+      "kind": "routing",
+      "timestamp": "2026-11-13T02:05:45.151253+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request a68a658469fd4708",
+      "kind": "routing",
+      "timestamp": "2026-11-13T02:16:42.137614+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request e5c83756742a462f",
+      "kind": "routing",
+      "timestamp": "2026-11-13T02:16:50.797957+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 112b01a1a7114283",
+      "kind": "routing",
+      "timestamp": "2026-11-13T02:16:55.498507+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 1c39df7d3e5347e9",
+      "kind": "routing",
+      "timestamp": "2026-11-13T02:27:42.089529+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request e649a63ed1024439",
+      "kind": "routing",
+      "timestamp": "2026-11-13T02:27:48.578796+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 81b4cad0ce774b00",
+      "kind": "routing",
+      "timestamp": "2026-11-13T02:38:47.161499+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 0936dbf036d94193",
+      "kind": "routing",
+      "timestamp": "2026-11-13T02:38:51.547073+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 4482c36d0d5a4c28",
+      "kind": "routing",
+      "timestamp": "2026-11-13T02:49:42.189582+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request cb40c7dccfd34cc6",
+      "kind": "routing",
+      "timestamp": "2026-11-13T02:49:46.428637+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request c5d91415f42746ed",
+      "kind": "routing",
+      "timestamp": "2026-11-13T03:01:43.021316+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 198b1b9ab69b40af",
+      "kind": "routing",
+      "timestamp": "2026-11-13T03:01:46.302852+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 507a9db98e3f41b6",
+      "kind": "routing",
+      "timestamp": "2026-11-13T03:12:53.264158+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 5857519480124a31",
+      "kind": "routing",
+      "timestamp": "2026-11-13T03:12:56.463346+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 744488c7f31e4f6d",
+      "kind": "routing",
+      "timestamp": "2026-11-13T03:23:43.740466+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request d1507320c62c4a87",
+      "kind": "routing",
+      "timestamp": "2026-11-13T03:23:48.756838+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request f2f1bebf5bdd4095",
+      "kind": "routing",
+      "timestamp": "2026-11-13T03:34:44.515127+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request ad44584836194ba0",
+      "kind": "routing",
+      "timestamp": "2026-11-13T03:34:47.587662+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 080f594247d6418b",
+      "kind": "routing",
+      "timestamp": "2026-11-13T03:45:42.336113+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 2ca3f179d0a643f3",
+      "kind": "routing",
+      "timestamp": "2026-11-13T03:45:45.336625+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request f040ffd992f44091",
+      "kind": "routing",
+      "timestamp": "2026-11-13T03:56:43.040181+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 0ae0b4ab769c4c66",
+      "kind": "routing",
+      "timestamp": "2026-11-13T03:56:49.934144+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 48488419c5ae4fd4",
+      "kind": "routing",
+      "timestamp": "2026-11-13T04:07:42.632411+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 342fa0af837e4d88",
+      "kind": "routing",
+      "timestamp": "2026-11-13T04:08:00.835739+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 6f0086c090c44248",
+      "kind": "routing",
+      "timestamp": "2026-11-13T04:18:45.311414+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 3078a3f662b542f7",
+      "kind": "routing",
+      "timestamp": "2026-11-13T04:19:15.191607+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 3cd1c437131c4b16",
+      "kind": "routing",
+      "timestamp": "2026-11-13T04:29:52.265344+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 2c85c9fbbcae429e",
+      "kind": "routing",
+      "timestamp": "2026-11-13T04:30:07.873451+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 51c89ebc6d9840f6",
+      "kind": "routing",
+      "timestamp": "2026-11-13T04:40:42.599840+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request a3f11f3636db4dfb",
+      "kind": "routing",
+      "timestamp": "2026-11-13T04:40:45.747193+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request dc53490b04d74634",
+      "kind": "routing",
+      "timestamp": "2026-11-13T04:52:03.107287+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 556e558671a745a4",
+      "kind": "routing",
+      "timestamp": "2026-11-13T04:52:07.073881+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 24608c5352e0411d",
+      "kind": "routing",
+      "timestamp": "2026-11-13T05:02:50.979951+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 64db20a0a38845c4",
+      "kind": "routing",
+      "timestamp": "2026-11-13T05:02:54.144541+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request becee578ebba4034",
+      "kind": "routing",
+      "timestamp": "2026-11-13T05:14:46.302287+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 1169d218075a4ec9",
+      "kind": "routing",
+      "timestamp": "2026-11-13T05:14:53.867298+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request a17a65888b39418b",
+      "kind": "routing",
+      "timestamp": "2026-11-13T05:25:54.728280+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 9779e9f916344bc0",
+      "kind": "routing",
+      "timestamp": "2026-11-13T05:26:02.732911+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request f45e0fc891ba4600",
+      "kind": "routing",
+      "timestamp": "2026-11-13T05:36:44.909054+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request f2205a4227ba410f",
+      "kind": "routing",
+      "timestamp": "2026-11-13T05:36:47.818355+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request ed94deee13c14eba",
+      "kind": "routing",
+      "timestamp": "2026-11-13T05:47:42.429552+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 3e5492271f6e4e03",
+      "kind": "routing",
+      "timestamp": "2026-11-13T05:47:45.937095+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 797d19f166fe4471",
+      "kind": "routing",
+      "timestamp": "2026-11-13T05:58:50.352946+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 809493b934754ac4",
+      "kind": "routing",
+      "timestamp": "2026-11-13T05:58:54.461413+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request a21c1d9dc94b4111",
+      "kind": "routing",
+      "timestamp": "2026-11-13T06:09:49.203325+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 3d2e4d29959746f0",
+      "kind": "routing",
+      "timestamp": "2026-11-13T06:09:53.977644+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 0e4229fce6e24683",
+      "kind": "routing",
+      "timestamp": "2026-11-13T06:20:49.863589+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 139d573fecf349d8",
+      "kind": "routing",
+      "timestamp": "2026-11-13T06:20:56.646323+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 0622889135684568",
+      "kind": "routing",
+      "timestamp": "2026-11-13T06:31:42.418400+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request d071452a4f3642e5",
+      "kind": "routing",
+      "timestamp": "2026-11-13T06:31:45.722090+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 214cb21acf35472e",
+      "kind": "routing",
+      "timestamp": "2026-11-13T06:42:42.871149+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 19f489fbd6924f41",
+      "kind": "routing",
+      "timestamp": "2026-11-13T06:42:46.142918+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request ceda03e2bdff4259",
+      "kind": "routing",
+      "timestamp": "2026-11-13T06:53:42.376978+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request d4d92426c8b44e05",
+      "kind": "routing",
+      "timestamp": "2026-11-13T06:53:50.371462+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 08951bfa207e40e8",
+      "kind": "routing",
+      "timestamp": "2026-11-13T07:04:42.691862+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 47aea42ef043475f",
+      "kind": "routing",
+      "timestamp": "2026-11-13T07:04:47.794734+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 627266f4106646c9",
+      "kind": "routing",
+      "timestamp": "2026-11-13T07:15:43.105582+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request a683541a3d2044de",
+      "kind": "routing",
+      "timestamp": "2026-11-13T07:15:46.916314+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 61be72cfc9f54e3a",
+      "kind": "routing",
+      "timestamp": "2026-11-13T07:26:42.335288+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request c247b0ed9b9a4628",
+      "kind": "routing",
+      "timestamp": "2026-11-13T07:26:46.069770+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request f5f9e9452df44da1",
+      "kind": "routing",
+      "timestamp": "2026-11-13T07:37:42.788925+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 40086aa55b18491b",
+      "kind": "routing",
+      "timestamp": "2026-11-13T07:37:46.782847+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 56aea1da943647ae",
+      "kind": "routing",
+      "timestamp": "2026-11-13T07:48:42.678921+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 74439341d3004f02",
+      "kind": "routing",
+      "timestamp": "2026-11-13T07:48:46.199183+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 1bb8e9b96da34053",
+      "kind": "routing",
+      "timestamp": "2026-11-13T08:00:10.312432+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 45e81460f2694326",
+      "kind": "routing",
+      "timestamp": "2026-11-13T08:00:14.753258+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 2d30c34c03ee4857",
+      "kind": "routing",
+      "timestamp": "2026-11-13T08:10:43.459912+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 30dfbef3a5514495",
+      "kind": "routing",
+      "timestamp": "2026-11-13T08:10:51.535152+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 224f997fc84e4d27",
+      "kind": "routing",
+      "timestamp": "2026-11-13T08:21:42.724065+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 303ee41af62b4880",
+      "kind": "routing",
+      "timestamp": "2026-11-13T08:21:48.349326+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request bb122c977b994902",
+      "kind": "routing",
+      "timestamp": "2026-11-13T08:32:42.384973+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request e822727ba8e24c12",
+      "kind": "routing",
+      "timestamp": "2026-11-13T08:32:46.369690+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 9fd3191976974c91",
+      "kind": "routing",
+      "timestamp": "2026-11-13T08:43:42.210735+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 817c45c9ea4944ff",
+      "kind": "routing",
+      "timestamp": "2026-11-13T08:43:45.892449+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 710bed362c004bea",
+      "kind": "routing",
+      "timestamp": "2026-11-13T08:54:42.863948+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 5638fdbc0a9a4930",
+      "kind": "routing",
+      "timestamp": "2026-11-13T08:54:48.248329+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 5d82c91e5768459f",
+      "kind": "routing",
+      "timestamp": "2026-11-13T09:05:42.713896+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 3c46e4bba6a14dec",
+      "kind": "routing",
+      "timestamp": "2026-11-13T09:05:45.984961+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request c42208a19a534ff9",
+      "kind": "routing",
+      "timestamp": "2026-11-13T09:16:42.969929+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 6cba1da6ec684998",
+      "kind": "routing",
+      "timestamp": "2026-11-13T09:16:46.143261+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 279983b30ff64886",
+      "kind": "routing",
+      "timestamp": "2026-11-13T09:27:42.386624+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request a30ab4bc9d174465",
+      "kind": "routing",
+      "timestamp": "2026-11-13T09:27:45.310203+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request cee9b7713ca54a11",
+      "kind": "routing",
+      "timestamp": "2026-11-13T09:38:42.206974+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 4d10732a8c3d48b8",
+      "kind": "routing",
+      "timestamp": "2026-11-13T09:38:45.854371+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request ec1f6ecb3f8f4b4b",
+      "kind": "routing",
+      "timestamp": "2026-11-13T09:49:42.285539+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 08f32c167be449d2",
+      "kind": "routing",
+      "timestamp": "2026-11-13T09:49:48.301001+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request bc7b2868f77c441c",
+      "kind": "routing",
+      "timestamp": "2026-11-13T10:00:49.764411+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 96488f7c5b6d4202",
+      "kind": "routing",
+      "timestamp": "2026-11-13T10:00:56.257266+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request fb05ec72cf9d47c0",
+      "kind": "routing",
+      "timestamp": "2026-11-13T10:11:42.206919+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 22f467621825427a",
+      "kind": "routing",
+      "timestamp": "2026-11-13T10:11:46.465119+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 29dfeec239ab4374",
+      "kind": "routing",
+      "timestamp": "2026-11-13T10:22:49.045751+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 382639e66a89438c",
+      "kind": "routing",
+      "timestamp": "2026-11-13T10:22:52.220157+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request f2f8d183f0e64509",
+      "kind": "routing",
+      "timestamp": "2026-11-13T10:33:42.238991+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 69c9b654381145ee",
+      "kind": "routing",
+      "timestamp": "2026-11-13T10:33:45.728306+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 134f691dbfcc441c",
+      "kind": "routing",
+      "timestamp": "2026-11-13T10:44:42.683418+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 02db20463eda416c",
+      "kind": "routing",
+      "timestamp": "2026-11-13T10:44:45.599934+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 2bcc559844d34374",
+      "kind": "routing",
+      "timestamp": "2026-11-13T10:55:42.070448+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 00a166fdd94f4e76",
+      "kind": "routing",
+      "timestamp": "2026-11-13T10:55:45.075883+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 60eb7bf0d8514580",
+      "kind": "routing",
+      "timestamp": "2026-11-13T11:06:42.937702+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 9d3b6e090c194b29",
+      "kind": "routing",
+      "timestamp": "2026-11-13T11:06:47.092887+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request da3c9dbdc4e74c16",
+      "kind": "routing",
+      "timestamp": "2026-11-13T11:17:42.678614+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 849aa99080b242ec",
+      "kind": "routing",
+      "timestamp": "2026-11-13T11:17:46.050041+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request ab0b5fbffa1349fe",
+      "kind": "routing",
+      "timestamp": "2026-11-13T11:28:42.270657+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 5a011c43a7254f1e",
+      "kind": "routing",
+      "timestamp": "2026-11-13T11:28:46.783653+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 856003438e1a43a5",
+      "kind": "routing",
+      "timestamp": "2026-11-13T11:39:44.167358+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 1585f31e620549ad",
+      "kind": "routing",
+      "timestamp": "2026-11-13T11:39:49.802138+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request fdecb37468c54c14",
+      "kind": "routing",
+      "timestamp": "2026-11-13T11:50:44.064065+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 9a64cf6ca5d346d7",
+      "kind": "routing",
+      "timestamp": "2026-11-13T11:50:51.294731+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 7263ec8d165a40bd",
+      "kind": "routing",
+      "timestamp": "2026-11-13T12:01:44.123209+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request ed7292103c05467e",
+      "kind": "routing",
+      "timestamp": "2026-11-13T12:01:47.588636+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request ff1d9bf0ce624bee",
+      "kind": "routing",
+      "timestamp": "2026-11-13T12:12:42.846176+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 4849e5e14720424e",
+      "kind": "routing",
+      "timestamp": "2026-11-13T12:12:46.982888+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 08ec1e3554334d85",
+      "kind": "routing",
+      "timestamp": "2026-11-13T12:23:43.054496+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 539721b724954b7d",
+      "kind": "routing",
+      "timestamp": "2026-11-13T12:23:47.191635+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 3442ec5931f34972",
+      "kind": "routing",
+      "timestamp": "2026-11-13T12:34:42.479556+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 456013c26105446f",
+      "kind": "routing",
+      "timestamp": "2026-11-13T12:34:45.551594+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 72f97302f4014b3d",
+      "kind": "routing",
+      "timestamp": "2026-11-13T12:45:42.607818+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 74848cdfaf3f4ad1",
+      "kind": "routing",
+      "timestamp": "2026-11-13T12:45:49.025968+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request bfaddd3ba1c247a9",
+      "kind": "routing",
+      "timestamp": "2026-11-13T12:56:42.111028+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 0caf1852a5774775",
+      "kind": "routing",
+      "timestamp": "2026-11-13T12:56:46.409246+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request bfb2b4739bbf4703",
+      "kind": "routing",
+      "timestamp": "2026-11-13T13:07:42.207792+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 221235dae91241db",
+      "kind": "routing",
+      "timestamp": "2026-11-13T13:07:46.928965+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request d1a81d6af1424e60",
+      "kind": "routing",
+      "timestamp": "2026-11-13T13:18:42.522894+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 72f410ac6d894033",
+      "kind": "routing",
+      "timestamp": "2026-11-13T13:18:46.078377+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 8d73cc8901c64d15",
+      "kind": "routing",
+      "timestamp": "2026-11-13T13:29:43.067164+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 95de7fdf2520439f",
+      "kind": "routing",
+      "timestamp": "2026-11-13T13:29:52.896050+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 0a81e5f7a45b4e76",
+      "kind": "routing",
+      "timestamp": "2026-11-13T13:40:43.442631+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 534b43a5236c408a",
+      "kind": "routing",
+      "timestamp": "2026-11-13T13:40:47.857126+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request ebafea3504da4143",
+      "kind": "routing",
+      "timestamp": "2026-11-13T13:51:43.279285+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 5a11bec5efa24ac8",
+      "kind": "routing",
+      "timestamp": "2026-11-13T13:51:47.158835+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 89c0cac9fe1a41af",
+      "kind": "routing",
+      "timestamp": "2026-11-13T14:02:42.673607+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 0e22d12863e14f39",
+      "kind": "routing",
+      "timestamp": "2026-11-13T14:02:46.978452+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 530022da6b0f4cff",
+      "kind": "routing",
+      "timestamp": "2026-11-13T14:13:52.125220+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 8576c209f1df4a92",
+      "kind": "routing",
+      "timestamp": "2026-11-13T14:13:56.350756+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request b86409889d85426f",
+      "kind": "routing",
+      "timestamp": "2026-11-13T14:24:46.665840+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request cea2600f4ed24bf5",
+      "kind": "routing",
+      "timestamp": "2026-11-13T14:24:51.560929+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request a2798861c8554bbb",
+      "kind": "routing",
+      "timestamp": "2026-11-13T14:35:42.715613+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request d2c72265e68248fa",
+      "kind": "routing",
+      "timestamp": "2026-11-13T14:35:45.953397+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request c4d5de1d09114c96",
+      "kind": "routing",
+      "timestamp": "2026-11-13T14:46:43.773932+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request f70bfd52603c42c1",
+      "kind": "routing",
+      "timestamp": "2026-11-13T14:46:47.773319+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 9de288c201d84f38",
+      "kind": "routing",
+      "timestamp": "2026-11-13T14:57:43.186958+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 1138b0f428714b07",
+      "kind": "routing",
+      "timestamp": "2026-11-13T14:57:47.196687+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 525a64bc778c403a",
+      "kind": "routing",
+      "timestamp": "2026-11-13T15:08:53.229345+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 2e1056a03ad54273",
+      "kind": "routing",
+      "timestamp": "2026-11-13T15:08:57.325325+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 02e0f906bd064fd4",
+      "kind": "routing",
+      "timestamp": "2026-11-13T15:19:42.047601+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request f038b88b992a4fc0",
+      "kind": "routing",
+      "timestamp": "2026-11-13T15:19:45.627235+00:00"
+    },
+    {
+      "detail": "delivered",
+      "kind": "morning_briefing",
+      "timestamp": "2026-11-13T15:30:01.187561+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 7f419302ff054d3b",
+      "kind": "routing",
+      "timestamp": "2026-11-13T15:30:42.259714+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 63ead885dd8b4776",
+      "kind": "routing",
+      "timestamp": "2026-11-13T15:30:42.636434+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 20cfe746f564489b",
+      "kind": "routing",
+      "timestamp": "2026-11-13T15:30:47.447509+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 2635dcd39f0049f8",
+      "kind": "routing",
+      "timestamp": "2026-11-13T15:30:51.959473+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 8bd652f4247a4108",
+      "kind": "routing",
+      "timestamp": "2026-11-13T15:41:42.443247+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 34bc068b940140ab",
+      "kind": "routing",
+      "timestamp": "2026-11-13T15:41:45.517249+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request d4b110807576454e",
+      "kind": "routing",
+      "timestamp": "2026-11-13T15:52:42.573333+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request ebce32df467746a2",
+      "kind": "routing",
+      "timestamp": "2026-11-13T15:52:52.589280+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 917faee1ea65437e",
+      "kind": "routing",
+      "timestamp": "2026-11-13T16:03:42.211610+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request b84683064a8740a8",
+      "kind": "routing",
+      "timestamp": "2026-11-13T16:03:47.341417+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 695014f4f0bf4f7f",
+      "kind": "routing",
+      "timestamp": "2026-11-13T16:14:42.931171+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 0e5ef9fb73ea47d6",
+      "kind": "routing",
+      "timestamp": "2026-11-13T16:14:47.276475+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 206093231f0344ae",
+      "kind": "routing",
+      "timestamp": "2026-11-13T16:25:42.589235+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request ab80e5aabc8b4e87",
+      "kind": "routing",
+      "timestamp": "2026-11-13T16:25:46.255170+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 9bb2cda0082e444e",
+      "kind": "routing",
+      "timestamp": "2026-11-13T16:36:42.222417+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 73f5a7f1174d4787",
+      "kind": "routing",
+      "timestamp": "2026-11-13T16:36:46.315582+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request f3ffbb247f554659",
+      "kind": "routing",
+      "timestamp": "2026-11-13T16:47:45.280298+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 8ec4bb59041e496d",
+      "kind": "routing",
+      "timestamp": "2026-11-13T16:47:48.621766+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 18be25c5f7044a6e",
+      "kind": "routing",
+      "timestamp": "2026-11-13T16:58:42.383057+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request e6d93a4c05174273",
+      "kind": "routing",
+      "timestamp": "2026-11-13T16:58:45.632449+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 90e4e36d02454055",
+      "kind": "routing",
+      "timestamp": "2026-11-13T17:09:42.199157+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 7dcda4bb62834ee0",
+      "kind": "routing",
+      "timestamp": "2026-11-13T17:09:47.404345+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 0165204898364191",
+      "kind": "routing",
+      "timestamp": "2026-11-13T17:20:44.339681+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request f08efb549b7a4e99",
+      "kind": "routing",
+      "timestamp": "2026-11-13T17:20:49.885483+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 43c9751566e84f51",
+      "kind": "routing",
+      "timestamp": "2026-11-13T17:31:42.609027+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 5a25679a881f4630",
+      "kind": "routing",
+      "timestamp": "2026-11-13T17:31:47.497612+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request f97fff7b583a420b",
+      "kind": "routing",
+      "timestamp": "2026-11-13T17:42:42.263044+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 374709ddc56e4af5",
+      "kind": "routing",
+      "timestamp": "2026-11-13T17:42:46.450460+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 2e391fb5e69b4ecb",
+      "kind": "routing",
+      "timestamp": "2026-11-13T17:53:42.134612+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 87be4c6e833d4c44",
+      "kind": "routing",
+      "timestamp": "2026-11-13T17:53:45.559768+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 51251d21b2ef478f",
+      "kind": "routing",
+      "timestamp": "2026-11-13T18:04:42.134035+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request a27515c4858a4d54",
+      "kind": "routing",
+      "timestamp": "2026-11-13T18:04:45.516368+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request a8824a0a5fdf45f7",
+      "kind": "routing",
+      "timestamp": "2026-11-13T18:15:43.365395+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request e37324b980564786",
+      "kind": "routing",
+      "timestamp": "2026-11-13T18:15:49.681615+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request dc09a2190bde4621",
+      "kind": "routing",
+      "timestamp": "2026-11-13T18:26:44.191015+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 25c15cf5978c4b1a",
+      "kind": "routing",
+      "timestamp": "2026-11-13T18:26:47.115481+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 6083d4e705454bcb",
+      "kind": "routing",
+      "timestamp": "2026-11-13T18:37:42.627566+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 9cf892e92a4f4ede",
+      "kind": "routing",
+      "timestamp": "2026-11-13T18:37:47.515373+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 6b38eeb3743245e6",
+      "kind": "routing",
+      "timestamp": "2026-11-13T18:48:42.335623+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 16510e37c35f4e06",
+      "kind": "routing",
+      "timestamp": "2026-11-13T18:48:54.231007+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 2959420c422c49ca",
+      "kind": "routing",
+      "timestamp": "2026-11-13T18:59:42.567718+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request ebf03fbaff33464b",
+      "kind": "routing",
+      "timestamp": "2026-11-13T19:00:18.696142+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 1f95098fee1c4ad3",
+      "kind": "routing",
+      "timestamp": "2026-11-13T19:10:59.501683+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 25dd7f54358e4acf",
+      "kind": "routing",
+      "timestamp": "2026-11-13T19:11:20.913760+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request de71e037dd6e411a",
+      "kind": "routing",
+      "timestamp": "2026-11-13T19:21:42.316581+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 2c0642d87d634427",
+      "kind": "routing",
+      "timestamp": "2026-11-13T19:21:45.395723+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 85c8aa27ccbf4471",
+      "kind": "routing",
+      "timestamp": "2026-11-13T19:32:42.629143+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request c54d5ca8012a43eb",
+      "kind": "routing",
+      "timestamp": "2026-11-13T19:32:47.114006+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 22b3423fe03a49ce",
+      "kind": "routing",
+      "timestamp": "2026-11-13T19:43:42.348068+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 10033a8c55094348",
+      "kind": "routing",
+      "timestamp": "2026-11-13T19:43:51.275678+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 6392717a775243e9",
+      "kind": "routing",
+      "timestamp": "2026-11-13T19:54:42.979173+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 184b443d1ced49e6",
+      "kind": "routing",
+      "timestamp": "2026-11-13T19:54:48.249780+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 7408c8795edd4fc4",
+      "kind": "routing",
+      "timestamp": "2026-11-13T20:05:47.041586+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request f2705f30cefe486c",
+      "kind": "routing",
+      "timestamp": "2026-11-13T20:05:54.120615+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 41c7ae8493524116",
+      "kind": "routing",
+      "timestamp": "2026-11-13T20:16:43.101534+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request d42a41726441408f",
+      "kind": "routing",
+      "timestamp": "2026-11-13T20:16:47.932870+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 2cfe844e3dbe4ba1",
+      "kind": "routing",
+      "timestamp": "2026-11-13T20:28:10.542937+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 772f9976032349d0",
+      "kind": "routing",
+      "timestamp": "2026-11-13T20:29:18.336326+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 292e99a8725e4232",
+      "kind": "routing",
+      "timestamp": "2026-11-13T20:39:43.498726+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 2e8106caaab5497a",
+      "kind": "routing",
+      "timestamp": "2026-11-13T20:39:49.917023+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 14a75f301a4b4866",
+      "kind": "routing",
+      "timestamp": "2026-11-13T20:50:43.159128+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request f4503295d66b412b",
+      "kind": "routing",
+      "timestamp": "2026-11-13T20:50:47.748268+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 51755eed33c44f04",
+      "kind": "routing",
+      "timestamp": "2026-11-13T21:01:42.102539+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request d60c6ecb3efd4282",
+      "kind": "routing",
+      "timestamp": "2026-11-13T21:01:47.058193+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 6bd43d2055fd4385",
+      "kind": "routing",
+      "timestamp": "2026-11-13T21:12:47.154445+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request bd57534df6464f66",
+      "kind": "routing",
+      "timestamp": "2026-11-13T21:12:52.858939+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 3076154272ea44e1",
+      "kind": "routing",
+      "timestamp": "2026-11-13T21:23:42.426692+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 7f60da5fa97440fc",
+      "kind": "routing",
+      "timestamp": "2026-11-13T21:23:45.822715+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request f099250a78854c6c",
+      "kind": "routing",
+      "timestamp": "2026-11-13T21:34:42.129563+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request b26260d07e514af6",
+      "kind": "routing",
+      "timestamp": "2026-11-13T21:34:45.442108+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 9198703675b54e4b",
+      "kind": "routing",
+      "timestamp": "2026-11-13T21:45:42.562227+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request ea56a34aa91e49d1",
+      "kind": "routing",
+      "timestamp": "2026-11-13T21:46:01.993834+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request cc736809bc244794",
+      "kind": "routing",
+      "timestamp": "2026-11-13T21:56:42.612212+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request ce560db7c7d348e3",
+      "kind": "routing",
+      "timestamp": "2026-11-13T21:56:47.690666+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 791a686094b7465a",
+      "kind": "routing",
+      "timestamp": "2026-11-13T22:07:43.294059+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 181bb87f30dc4dff",
+      "kind": "routing",
+      "timestamp": "2026-11-13T22:07:48.529966+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 53214fc32925419f",
+      "kind": "routing",
+      "timestamp": "2026-11-13T22:18:42.320700+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request fa254053de9347ff",
+      "kind": "routing",
+      "timestamp": "2026-11-13T22:18:48.174518+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 897a33731f574163",
+      "kind": "routing",
+      "timestamp": "2026-11-13T22:29:44.045981+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 41934a58f4fc44bf",
+      "kind": "routing",
+      "timestamp": "2026-11-13T22:29:50.347560+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 194568f94c8d4699",
+      "kind": "routing",
+      "timestamp": "2026-11-13T22:40:48.637917+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 5d55c0913e7f4c28",
+      "kind": "routing",
+      "timestamp": "2026-11-13T22:40:54.002918+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request a3366048738b429e",
+      "kind": "routing",
+      "timestamp": "2026-11-13T22:51:43.182379+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request f5df0568cdc6415d",
+      "kind": "routing",
+      "timestamp": "2026-11-13T22:51:47.800964+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 5a4866f112dc4545",
+      "kind": "routing",
+      "timestamp": "2026-11-13T23:02:42.210695+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 8542fec3d1ac466b",
+      "kind": "routing",
+      "timestamp": "2026-11-13T23:02:45.943225+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 8e93bb7509f14899",
+      "kind": "routing",
+      "timestamp": "2026-11-13T23:13:42.082660+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 6eb974f0ff3b4520",
+      "kind": "routing",
+      "timestamp": "2026-11-13T23:13:45.651866+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request e8c460c16c9d42a9",
+      "kind": "routing",
+      "timestamp": "2026-11-13T23:24:45.773142+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 30529a3a5bfc40aa",
+      "kind": "routing",
+      "timestamp": "2026-11-13T23:24:49.408808+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request dddb1ea98a20425d",
+      "kind": "routing",
+      "timestamp": "2026-11-13T23:35:42.494299+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 7506286ac83d4d66",
+      "kind": "routing",
+      "timestamp": "2026-11-13T23:35:46.578785+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 2ac5b25568824f91",
+      "kind": "routing",
+      "timestamp": "2026-11-13T23:46:42.372196+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 506686ce49774db9",
+      "kind": "routing",
+      "timestamp": "2026-11-13T23:46:46.679819+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request d6b8efe3f588439f",
+      "kind": "routing",
+      "timestamp": "2026-11-13T23:57:42.066918+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 49e07279e9004626",
+      "kind": "routing",
+      "timestamp": "2026-11-13T23:57:51.600425+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request b3719e88e6574e07",
+      "kind": "routing",
+      "timestamp": "2026-11-14T00:08:45.470931+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request ba9b7100ee5b45d8",
+      "kind": "routing",
+      "timestamp": "2026-11-14T00:08:48.986089+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request ebb6b30c6018459f",
+      "kind": "routing",
+      "timestamp": "2026-11-14T00:19:42.291728+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 5024b46edcca4f8b",
+      "kind": "routing",
+      "timestamp": "2026-11-14T00:19:45.301403+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 6886109b5b3745a1",
+      "kind": "routing",
+      "timestamp": "2026-11-14T00:30:42.402925+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 8dacdee97dd44e23",
+      "kind": "routing",
+      "timestamp": "2026-11-14T00:30:45.996148+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 534d9468b41e4532",
+      "kind": "routing",
+      "timestamp": "2026-11-14T00:41:42.371009+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request c96ec1042e114cdf",
+      "kind": "routing",
+      "timestamp": "2026-11-14T00:41:48.433546+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 18689f3799374ab5",
+      "kind": "routing",
+      "timestamp": "2026-11-14T00:52:42.332940+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request e16fd3b4ef6b4a2a",
+      "kind": "routing",
+      "timestamp": "2026-11-14T00:52:45.993664+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request 955e02e20cea4cee",
+      "kind": "routing",
+      "timestamp": "2026-11-14T01:03:42.224885+00:00"
+    },
+    {
+      "detail": "cloud model handled reasoning_heavy request da746cb31fec4711",
+      "kind": "routing",
+      "timestamp": "2026-11-14T01:03:45.160787+00:00"
+    }
+  ],
+  "preferences": {
+    "deployment_probe": "cloud-run-20261105"
+  }
+}

@@ -1,0 +1,333 @@
+{
+  "apiVersion": "run.googleapis.com/v1",
+  "kind": "Instance",
+  "metadata": {
+    "annotations": {
+      "run.googleapis.com/client-name": "gcloud",
+      "run.googleapis.com/client-version": "592.0.0",
+      "run.googleapis.com/ingress": "all",
+      "run.googleapis.com/ingress-status": "all",
+      "run.googleapis.com/invoker-iam-disabled": "true",
+      "run.googleapis.com/operation-id": "0cdfd0cd-eb69-4d9c-b047-4fed5e337964",
+      "run.googleapis.com/ssh-enabled": "true",
+      "serving.knative.dev/creator": "priyanshiranawat15@gmail.com",
+      "serving.knative.dev/lastModifier": "priyanshiranawat15@gmail.com"
+    },
+    "creationTimestamp": "2026-11-05T19:23:51.336571Z",
+    "generation": 20,
+    "labels": {
+      "cloud.googleapis.com/location": "us-west1",
+      "run.googleapis.com/lastUpdatedTime": "2026-11-12T01:34:32.005092Z"
+    },
+    "name": "cardinal-a3",
+    "namespace": "1002329393529",
+    "resourceVersion": "AAZgCwi+rRs",
+    "selfLink": "/apis/run.googleapis.com/v1/namespaces/1002329393529/instances/cardinal-a3",
+    "uid": "015d4550-3c39-4519-bc42-6f3d9d03f263"
+  },
+  "spec": {
+    "containers": [
+      {
+        "env": [
+          {
+            "name": "ASSISTANT_TIMEZONE",
+            "value": "America/Los_Angeles"
+          },
+          {
+            "name": "ASSISTANT_LOCATION",
+            "value": "Los Angeles, CA"
+          },
+          {
+            "name": "ASSISTANT_LATITUDE",
+            "value": "34.0522"
+          },
+          {
+            "name": "ASSISTANT_LONGITUDE",
+            "value": "-118.2437"
+          },
+          {
+            "name": "ASSISTANT_PUBLIC_NAME",
+            "value": "Cardinal"
+          },
+          {
+            "name": "NVIDIA_MODEL_ID",
+            "value": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+          },
+          {
+            "name": "NVIDIA_BASE_URL",
+            "value": "https://integrate.api.nvidia.com/v1"
+          },
+          {
+            "name": "OLLAMA_MODEL",
+            "value": "gemma4:e2b-it-qat"
+          },
+          {
+            "name": "OLLAMA_NUM_CTX",
+            "value": "65536"
+          },
+          {
+            "name": "OLLAMA_BASE_URL",
+            "value": "http://100.88.26.53:11434"
+          },
+          {
+            "name": "OLLAMA_SOCKS_PROXY",
+            "value": "socks5://127.0.0.1:1055"
+          },
+          {
+            "name": "FORCE_CLOUD_RATE_LIMIT",
+            "value": "false"
+          },
+          {
+            "name": "TELEGRAM_ALLOWED_USER_IDS",
+            "value": "1854913679"
+          },
+          {
+            "name": "TELEGRAM_ALLOWED_USERS",
+            "value": "1854913679"
+          },
+          {
+            "name": "RUN_HERMES_GATEWAY",
+            "value": "true"
+          },
+          {
+            "name": "CARDINAL_TELEGRAM_ENABLED",
+            "value": "false"
+          },
+          {
+            "name": "IMAP_HOST",
+            "value": "imap.gmail.com"
+          },
+          {
+            "name": "IMAP_PORT",
+            "value": "993"
+          },
+          {
+            "name": "SMTP_HOST",
+            "value": "smtp.gmail.com"
+          },
+          {
+            "name": "SMTP_PORT",
+            "value": "465"
+          },
+          {
+            "name": "EMAIL_USERNAME",
+            "value": "cardinal.a3.test.2026@gmail.com"
+          },
+          {
+            "name": "EMAIL_ALLOWED_RECIPIENTS",
+            "value": "cardinal.a3.test.2026@gmail.com"
+          },
+          {
+            "name": "STATE_DIR",
+            "value": "/var/lib/cardinal"
+          },
+          {
+            "name": "PERSIST_MOUNT",
+            "value": "/mnt/agent-state"
+          },
+          {
+            "name": "HERMES_HOME",
+            "value": "/var/lib/cardinal/hermes"
+          },
+          {
+            "name": "TAILSCALE_HOSTNAME",
+            "value": "cardinal-cloud-agent"
+          },
+          {
+            "name": "TAILSCALE_STATE_DIR",
+            "value": "/mnt/agent-state/tailscale"
+          },
+          {
+            "name": "HERMES_TIMEZONE",
+            "value": "America/Los_Angeles"
+          },
+          {
+            "name": "TZ",
+            "value": "America/Los_Angeles"
+          },
+          {
+            "name": "TELEGRAM_HOME_CHANNEL",
+            "value": "1854913679"
+          },
+          {
+            "name": "CONFIGURE_HERMES_CRON",
+            "value": "true"
+          },
+          {
+            "name": "CRON_BOOTSTRAP_DELAY_SECONDS",
+            "value": "120"
+          },
+          {
+            "name": "ASSISTANT_API_KEY",
+            "valueFrom": {
+              "secretKeyRef": {
+                "key": "latest",
+                "name": "cardinal-api-key"
+              }
+            }
+          },
+          {
+            "name": "API_SERVER_KEY",
+            "valueFrom": {
+              "secretKeyRef": {
+                "key": "latest",
+                "name": "cardinal-api-key"
+              }
+            }
+          },
+          {
+            "name": "NVIDIA_API_KEY",
+            "valueFrom": {
+              "secretKeyRef": {
+                "key": "latest",
+                "name": "nvidia-api-key"
+              }
+            }
+          },
+          {
+            "name": "TELEGRAM_BOT_TOKEN",
+            "valueFrom": {
+              "secretKeyRef": {
+                "key": "latest",
+                "name": "telegram-bot-token"
+              }
+            }
+          },
+          {
+            "name": "GMAIL_OAUTH_CLIENT_ID",
+            "valueFrom": {
+              "secretKeyRef": {
+                "key": "latest",
+                "name": "gmail-oauth-client-id"
+              }
+            }
+          },
+          {
+            "name": "GMAIL_OAUTH_CLIENT_SECRET",
+            "valueFrom": {
+              "secretKeyRef": {
+                "key": "latest",
+                "name": "gmail-oauth-client-secret"
+              }
+            }
+          },
+          {
+            "name": "GMAIL_OAUTH_REFRESH_TOKEN",
+            "valueFrom": {
+              "secretKeyRef": {
+                "key": "latest",
+                "name": "gmail-oauth-refresh-token"
+              }
+            }
+          },
+          {
+            "name": "CALENDAR_ICS_URL",
+            "valueFrom": {
+              "secretKeyRef": {
+                "key": "latest",
+                "name": "calendar-ics-url"
+              }
+            }
+          },
+          {
+            "name": "BRAVE_SEARCH_API_KEY",
+            "valueFrom": {
+              "secretKeyRef": {
+                "key": "latest",
+                "name": "brave-search-api-key"
+              }
+            }
+          },
+          {
+            "name": "TAILSCALE_AUTHKEY",
+            "valueFrom": {
+              "secretKeyRef": {
+                "key": "latest",
+                "name": "tailscale-authkey"
+              }
+            }
+          }
+        ],
+        "image": "us-west1-docker.pkg.dev/cardinal-assignment-3-513817/cardinal/cardinal:final-64k-oauth-20261112-013159",
+        "ports": [
+          {
+            "containerPort": 8080,
+            "name": "http1"
+          }
+        ],
+        "resources": {
+          "limits": {
+            "cpu": "1",
+            "memory": "2Gi"
+          }
+        },
+        "startupProbe": {
+          "failureThreshold": 30,
+          "httpGet": {
+            "path": "/health",
+            "port": 8080
+          },
+          "initialDelaySeconds": 10,
+          "periodSeconds": 10,
+          "timeoutSeconds": 5
+        },
+        "volumeMounts": [
+          {
+            "mountPath": "/mnt/agent-state",
+            "name": "cloud-storage-wor-vah"
+          }
+        ]
+      }
+    ],
+    "restartPolicy": "Always",
+    "sandboxes": {},
+    "serviceAccountName": "cardinal-runtime@cardinal-assignment-3-513817.iam.gserviceaccount.com",
+    "volumes": [
+      {
+        "csi": {
+          "driver": "gcsfuse.run.googleapis.com",
+          "volumeAttributes": {
+            "bucketName": "cardinal-a3-state-1002329393529",
+            "mountOptions": "uid=1000,gid=1000,file-mode=600,dir-mode=700"
+          }
+        },
+        "name": "cloud-storage-wor-vah"
+      }
+    ]
+  },
+  "status": {
+    "conditions": [
+      {
+        "lastTransitionTime": "2026-11-12T01:35:14.349413Z",
+        "message": "Imported container image in 25.36s.",
+        "status": "True",
+        "type": "ContainerReady"
+      },
+      {
+        "lastTransitionTime": "2026-11-12T01:35:14.648161Z",
+        "message": "Provisioned imported containers.",
+        "status": "True",
+        "type": "ResourcesAvailable"
+      },
+      {
+        "lastTransitionTime": "2026-11-12T02:26:07.884571Z",
+        "message": "System will retry after 30:00 from lastTransitionTime for polling interval",
+        "reason": "WaitingForOperation",
+        "severity": "Info",
+        "status": "True",
+        "type": "Retry"
+      },
+      {
+        "lastTransitionTime": "2026-11-12T01:35:23.972767Z",
+        "message": "Started instance in 8.08s.",
+        "status": "True",
+        "type": "Running"
+      }
+    ],
+    "logUri": "https://console.cloud.google.com/logs/viewer?project=cardinal-assignment-3-513817&advancedFilter=resource.type%3D%22cloud_run_instance%22%0Aresource.labels.location%3D%22us-west1%22%0Aresource.labels.instance_name%3D%22cardinal-a3%22",
+    "observedGeneration": 20,
+    "urls": [
+      "https://cardinal-a3-1002329393529.us-west1.run.app"
+    ]
+  }
+}

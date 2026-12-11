@@ -1,0 +1,39 @@
+gs://cardinal-a3-state-1002329393529/:
+
+gs://cardinal-a3-state-1002329393529/snapshots/:
+         0  2026-11-05T19:31:38Z  gs://cardinal-a3-state-1002329393529/snapshots/
+    663399  2026-11-14T01:05:00Z  gs://cardinal-a3-state-1002329393529/snapshots/audit.jsonl
+     85965  2026-11-14T01:05:00Z  gs://cardinal-a3-state-1002329393529/snapshots/memory.json
+
+gs://cardinal-a3-state-1002329393529/tailscale/:
+         0  2026-11-05T19:24:26Z  gs://cardinal-a3-state-1002329393529/tailscale/
+     15989  2026-11-06T15:56:12Z  gs://cardinal-a3-state-1002329393529/tailscale/derpmap.cached.json
+      2838  2026-11-05T19:25:00Z  gs://cardinal-a3-state-1002329393529/tailscale/tailscaled.state
+
+gs://cardinal-a3-state-1002329393529/tailscale/dns-cache/:
+         0  2026-11-05T19:24:27Z  gs://cardinal-a3-state-1002329393529/tailscale/dns-cache/
+       325  2026-11-12T01:35:27Z  gs://cardinal-a3-state-1002329393529/tailscale/dns-cache/dns-controlplane.tailscale.com.json
+
+gs://cardinal-a3-state-1002329393529/tailscale/files/:
+         0  2026-11-05T19:24:59Z  gs://cardinal-a3-state-1002329393529/tailscale/files/
+
+gs://cardinal-a3-state-1002329393529/tailscale/files/priyanshiranawat15-gmail.com-uid-5234592122485985/:
+         0  2026-11-05T19:25:00Z  gs://cardinal-a3-state-1002329393529/tailscale/files/priyanshiranawat15-gmail.com-uid-5234592122485985/
+
+gs://cardinal-a3-state-1002329393529/tailscale/profile-data/:
+         0  2026-11-05T19:24:59Z  gs://cardinal-a3-state-1002329393529/tailscale/profile-data/
+
+gs://cardinal-a3-state-1002329393529/tailscale/profile-data/6abb/:
+         0  2026-11-05T19:24:59Z  gs://cardinal-a3-state-1002329393529/tailscale/profile-data/6abb/
+
+gs://cardinal-a3-state-1002329393529/tailscale/profile-data/6abb/favorites/:
+         0  2026-11-05T19:24:59Z  gs://cardinal-a3-state-1002329393529/tailscale/profile-data/6abb/favorites/
+         2  2026-11-05T19:24:59Z  gs://cardinal-a3-state-1002329393529/tailscale/profile-data/6abb/favorites/6661766f7269746573
+
+gs://cardinal-a3-state-1002329393529/tailscale/profile-data/6abb/netmap-cache/:
+         0  2026-11-05T19:25:00Z  gs://cardinal-a3-state-1002329393529/tailscale/profile-data/6abb/netmap-cache/
+
+gs://cardinal-a3-state-1002329393529/tailscale/profile-data/6abb/service-client-prefs/:
+         0  2026-11-05T19:24:59Z  gs://cardinal-a3-state-1002329393529/tailscale/profile-data/6abb/service-client-prefs/
+         2  2026-11-05T19:24:59Z  gs://cardinal-a3-state-1002329393529/tailscale/profile-data/6abb/service-client-prefs/736572766963652d636c69656e742d7072656673
+TOTAL: 17 objects, 768520 bytes (750.51kiB)

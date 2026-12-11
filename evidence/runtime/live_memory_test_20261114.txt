@@ -1,0 +1,18 @@
+Cardinal non-disruptive live memory verification
+verified_utc=2026-11-14T22:31:59Z
+instance=cardinal-a3
+region=us-west1
+deployed_image_digest=sha256:b3d82daf327704c5dc8e6a8371c640907a8bda9492d44ce5a7efd8f57e094993
+restart_or_redeploy_performed=NO
+synthetic_key=grading_memory
+synthetic_value=Orchid milestone is Tuesday
+initial_restore_source=/mnt/agent-state/snapshots/memory.json
+remember_result=saved
+snapshot_target=/mnt/agent-state/snapshots/memory.json
+snapshot_event_utc=2026-11-14T22:31:58.630983+00:00
+separate_process_recall=Orchid milestone is Tuesday
+mounted_snapshot_readback=Orchid milestone is Tuesday
+result=PASS
+
+Only the synthetic test key/value and sanitized operational metadata are
+recorded here. No credentials or unrelated stored memory were exported.

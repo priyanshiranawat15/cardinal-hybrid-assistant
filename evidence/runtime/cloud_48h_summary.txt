@@ -1,0 +1,40 @@
+Cardinal Cloud Run Instance - sanitized 48-hour evidence
+Generated from Google Cloud Logging on 2026-11-08.
+Project: cardinal-assignment-3-513817
+Resource type: cloud_run_instance
+Instance: cardinal-a3
+Region: us-west1
+
+Observation interval (inclusive):
+start=2026-11-05T20:20:45Z
+end=2026-11-07T20:20:45Z
+duration_hours=48.00
+
+All instance records:
+count=3309
+first=2026-11-05T20:20:52.074210Z
+last=2026-11-07T20:19:29.171063Z
+utc_hour_buckets_touched=49
+utc_hour_buckets_with_records=49
+missing_hour_buckets=none
+
+Application chat execution records (stdout contains POST /v1/chat/completions):
+count=586
+first=2026-11-05T20:24:30.926095Z
+last=2026-11-07T20:15:37.044527Z
+max_adjacent_gap_minutes=11.84
+2026-11-05=82
+2026-11-06=278
+2026-11-07=226
+
+Additional persistence evidence:
+Cloud Logging contains recurring GCS FUSE garbage-collection success records at roughly
+ten-minute intervals for mount cardinal-a3-state-1002329393529 throughout the window.
+
+Reproduction filters (secret- and prompt-free):
+1. resource.type="cloud_run_instance" with the exact timestamp bounds above; order
+   ascending; limit 50000; count timestamps and group by YYYY-MM-DDTHH.
+2. Add logName="projects/cardinal-assignment-3-513817/logs/run.googleapis.com%2Fstdout"
+   and textPayload:"POST /v1/chat/completions"; compute adjacent timestamp gaps.
+
+No prompt text, API key, token, password, ICS URL, or secret value is included here.

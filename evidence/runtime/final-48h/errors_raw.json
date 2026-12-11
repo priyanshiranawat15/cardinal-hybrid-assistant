@@ -1,0 +1,40 @@
+[
+  {
+    "insertId": "6af5dbc4000784cd129d887f",
+    "labels": {
+      "instanceId": "00e8a408bd888dccc4ceb9b550104eaf511a8d1b3190c9d5448acd4be203b3ae64b6abff035b1c4f73b8bc0c54a70b96c8e60ceee5126b435ee543f703fb013eaff14c5e2fb00f320c42f2549bfcb366ba7e3bee122cc0bcd39b2c9f68"
+    },
+    "logName": "projects/cardinal-assignment-3-513817/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-11-12T15:31:16.642558283Z",
+    "resource": {
+      "labels": {
+        "instance_name": "cardinal-a3",
+        "location": "us-west1",
+        "project_id": "cardinal-assignment-3-513817"
+      },
+      "type": "cloud_run_instance"
+    },
+    "severity": "ERROR",
+    "textPayload": "Traceback (most recent call last):\n  File \"/app/src/cardinal/router.py\", line 132, in complete\n    result = await self._attempt(\n             ^^^^^^^^^^^^^^^^^^^^\n  File \"/app/src/cardinal/router.py\", line 230, in _attempt\n    result = await call(payload)\n             ^^^^^^^^^^^^^^^^^^^\n  File \"/app/src/cardinal/router.py\", line 333, in _cloud\n    response.raise_for_status()\n  File \"/usr/local/lib/python3.12/site-packages/httpx/_models.py\", line 829, in raise_for_status\n    raise HTTPStatusError(message, request=request, response=self)\nhttpx.HTTPStatusError: Server error '503 Service Unavailable' for url 'https://integrate.api.nvidia.com/v1/chat/completions'",
+    "timestamp": "2026-11-12T15:31:16.492749Z"
+  },
+  {
+    "insertId": "6af5dbc40007850477900a98",
+    "labels": {
+      "instanceId": "00e8a408bd888dccc4ceb9b550104eaf511a8d1b3190c9d5448acd4be203b3ae64b6abff035b1c4f73b8bc0c54a70b96c8e60ceee5126b435ee543f703fb013eaff14c5e2fb00f320c42f2549bfcb366ba7e3bee122cc0bcd39b2c9f68"
+    },
+    "logName": "projects/cardinal-assignment-3-513817/logs/run.googleapis.com%2Fstderr",
+    "receiveTimestamp": "2026-11-12T15:31:16.642558283Z",
+    "resource": {
+      "labels": {
+        "instance_name": "cardinal-a3",
+        "location": "us-west1",
+        "project_id": "cardinal-assignment-3-513817"
+      },
+      "type": "cloud_run_instance"
+    },
+    "severity": "ERROR",
+    "textPayload": "Traceback (most recent call last):\n  File \"/usr/local/lib/python3.12/site-packages/uvicorn/protocols/http/httptools_impl.py\", line 422, in run_asgi\n    result = await app(  # type: ignore[func-returns-value]\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/uvicorn/middleware/proxy_headers.py\", line 63, in __call__\n    return await self.app(scope, receive, send)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/fastapi/applications.py\", line 1194, in __call__\n    await super().__call__(scope, receive, send)\n  File \"/usr/local/lib/python3.12/site-packages/starlette/applications.py\", line 96, in __call__\n    await self.middleware_stack(scope, receive, send)\n  File \"/usr/local/lib/python3.12/site-packages/starlette/middleware/errors.py\", line 186, in __call__\n    raise exc\n  File \"/usr/local/lib/python3.12/site-packages/starlette/middleware/errors.py\", line 164, in __call__\n    await self.app(scope, receive, _send)\n  File \"/usr/local/lib/python3.12/site-packages/fastapi/telemetry/_asgi.py\", line 151, in __call__\n    await self.app(scope, receive, send)\n  File \"/usr/local/lib/python3.12/site-packages/starlette/middleware/exceptions.py\", line 63, in __call__\n    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)\n  File \"/usr/local/lib/python3.12/site-packages/starlette/_exception_handler.py\", line 53, in wrapped_app\n    raise exc\n  File \"/usr/local/lib/python3.12/site-packages/starlette/_exception_handler.py\", line 42, in wrapped_app\n    await app(scope, receive, sender)\n  File \"/usr/local/lib/python3.12/site-packages/fastapi/middleware/asyncexitstack.py\", line 18, in __call__\n    await self.app(scope, receive, send)\n  File \"/usr/local/lib/python3.12/site-packages/starlette/routing.py\", line 683, in __call__\n    await self.middleware_stack(scope, receive, send)\n  File \"/usr/local/lib/python3.12/site-packages/fastapi/routing.py\", line 2811, in app\n    await route.handle(scope, receive, send)\n  File \"/usr/local/lib/python3.12/site-packages/fastapi/routing.py\", line 1330, in handle\n    await super().handle(scope, receive, send)\n  File \"/usr/local/lib/python3.12/site-packages/starlette/routing.py\", line 289, in handle\n    await self.app(scope, receive, send)\n  File \"/usr/local/lib/python3.12/site-packages/fastapi/routing.py\", line 166, in app\n    await wrap_app_handling_exceptions(app, request)(scope, receive, send)\n  File \"/usr/local/lib/python3.12/site-packages/starlette/_exception_handler.py\", line 53, in wrapped_app\n    raise exc\n  File \"/usr/local/lib/python3.12/site-packages/starlette/_exception_handler.py\", line 42, in wrapped_app\n    await app(scope, receive, sender)\n  File \"/usr/local/lib/python3.12/site-packages/fastapi/routing.py\", line 152, in app\n    response = await f(request)\n               ^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/fastapi/routing.py\", line 745, in app\n    raw_response = await run_endpoint_function(\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/fastapi/routing.py\", line 372, in run_endpoint_function\n    return await dependant.call(**values)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/src/cardinal/app.py\", line 88, in completions\n    return await router.complete(payload)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/src/cardinal/router.py\", line 144, in complete\n    result = await self._attempt(\n             ^^^^^^^^^^^^^^^^^^^^\n  File \"/app/src/cardinal/router.py\", line 230, in _attempt\n    result = await call(payload)\n             ^^^^^^^^^^^^^^^^^^^\n  File \"/app/src/cardinal/router.py\", line 353, in _local\n    response.raise_for_status()\n  File \"/usr/local/lib/python3.12/site-packages/httpx/_models.py\", line 829, in raise_for_status\n    raise HTTPStatusError(message, request=request, response=self)\nhttpx.HTTPStatusError: Client error '400 Bad Request' for url 'http://100.88.26.53:11434/api/chat'",
+    "timestamp": "2026-11-12T15:31:16.492804Z"
+  }
+]

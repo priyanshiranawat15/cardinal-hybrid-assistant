@@ -1,0 +1,11 @@
+.env
+.gmail-oauth-token.json
+client_secret_*.json
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.pyc
+state/
+evidence/private/
+*.zip

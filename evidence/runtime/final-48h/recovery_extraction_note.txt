@@ -1,0 +1,13 @@
+Recovery evidence extraction correction
+
+The original focused Cloud Logging query searched only textPayload. During the
+official 48-hour window, all 48 recovery markers were structured records under
+jsonPayload.event="state_snapshot_completed". Therefore, that focused query
+returned an empty JSON array even though the canonical primary export contained
+the recovery records and the primary-log validator counted them correctly.
+
+recovery_raw.json was regenerated from cloud_run_instance_raw.json using the
+same payload normalization and recovery-token logic used by the primary-log
+validator. It is an exact, unchanged subset of the canonical export: no
+timestamps or payloads were modified, no synthetic evidence was added, and the
+48-hour run was not repeated.

@@ -1,0 +1,74 @@
+[
+  {
+    "insertId": "6af518eb00087af48eaa147c",
+    "labels": {
+      "instanceId": "00e8a408bd888dccc4ceb9b550104eaf511a8d1b3190c9d5448acd4be203b3ae64b6abff035b1c4f73b8bc0c54a70b96c8e60ceee5126b435ee543f703fb013eaff14c5e2fb00f320c42f2549bfcb366ba7e3bee122cc0bcd39b2c9f68"
+    },
+    "logName": "projects/cardinal-assignment-3-513817/logs/run.googleapis.com%2Fstdout",
+    "receiveTimestamp": "2026-11-12T01:39:55.560550437Z",
+    "resource": {
+      "labels": {
+        "instance_name": "cardinal-a3",
+        "location": "us-west1",
+        "project_id": "cardinal-assignment-3-513817"
+      },
+      "type": "cloud_run_instance"
+    },
+    "textPayload": "  Name: Cardinal proactive alerts",
+    "timestamp": "2026-11-12T01:39:55.555764Z"
+  },
+  {
+    "insertId": "6af51904000e35df3c293e2e",
+    "labels": {
+      "instanceId": "00e8a408bd888dccc4ceb9b550104eaf511a8d1b3190c9d5448acd4be203b3ae64b6abff035b1c4f73b8bc0c54a70b96c8e60ceee5126b435ee543f703fb013eaff14c5e2fb00f320c42f2549bfcb366ba7e3bee122cc0bcd39b2c9f68"
+    },
+    "logName": "projects/cardinal-assignment-3-513817/logs/run.googleapis.com%2Fstdout",
+    "receiveTimestamp": "2026-11-12T01:40:21.271012352Z",
+    "resource": {
+      "labels": {
+        "instance_name": "cardinal-a3",
+        "location": "us-west1",
+        "project_id": "cardinal-assignment-3-513817"
+      },
+      "type": "cloud_run_instance"
+    },
+    "textPayload": "    Name:      Cardinal morning briefing",
+    "timestamp": "2026-11-12T01:40:20.931295Z"
+  },
+  {
+    "insertId": "6af51904000e360151074c04",
+    "labels": {
+      "instanceId": "00e8a408bd888dccc4ceb9b550104eaf511a8d1b3190c9d5448acd4be203b3ae64b6abff035b1c4f73b8bc0c54a70b96c8e60ceee5126b435ee543f703fb013eaff14c5e2fb00f320c42f2549bfcb366ba7e3bee122cc0bcd39b2c9f68"
+    },
+    "logName": "projects/cardinal-assignment-3-513817/logs/run.googleapis.com%2Fstdout",
+    "receiveTimestamp": "2026-11-12T01:40:21.271012352Z",
+    "resource": {
+      "labels": {
+        "instance_name": "cardinal-a3",
+        "location": "us-west1",
+        "project_id": "cardinal-assignment-3-513817"
+      },
+      "type": "cloud_run_instance"
+    },
+    "textPayload": "    Name:      Cardinal end-of-day recap",
+    "timestamp": "2026-11-12T01:40:20.931329Z"
+  },
+  {
+    "insertId": "6af51904000e3615899a82be",
+    "labels": {
+      "instanceId": "00e8a408bd888dccc4ceb9b550104eaf511a8d1b3190c9d5448acd4be203b3ae64b6abff035b1c4f73b8bc0c54a70b96c8e60ceee5126b435ee543f703fb013eaff14c5e2fb00f320c42f2549bfcb366ba7e3bee122cc0bcd39b2c9f68"
+    },
+    "logName": "projects/cardinal-assignment-3-513817/logs/run.googleapis.com%2Fstdout",
+    "receiveTimestamp": "2026-11-12T01:40:21.271012352Z",
+    "resource": {
+      "labels": {
+        "instance_name": "cardinal-a3",
+        "location": "us-west1",
+        "project_id": "cardinal-assignment-3-513817"
+      },
+      "type": "cloud_run_instance"
+    },
+    "textPayload": "    Name:      Cardinal proactive alerts",
+    "timestamp": "2026-11-12T01:40:20.931349Z"
+  }
+]

@@ -1,0 +1,15 @@
+Cloud Run Instance 48-hour primary-log validation
+requested_start_utc=2026-11-12T01:39:34+00:00
+requested_end_utc=2026-11-14T01:39:34+00:00
+requested_duration_hours=48.00
+records_in_window=5417
+first_record_utc=2026-11-12T01:39:55.555744+00:00
+last_record_utc=2026-11-14T01:36:45.624651+00:00
+hourly_buckets_with_records=48/48
+missing_hourly_buckets=NONE
+maximum_adjacent_log_gap_minutes=4.89
+chat_completion_records=532
+scheduler_records=8
+recovery_records=48
+severity_counts={"DEFAULT": 5407, "ERROR": 2, "INFO": 8}
+primary_log_hourly_coverage=PASS
